@@ -33,7 +33,7 @@ Power is supplied by two 18650 batteries in series.
 
 📜 Arduino Code
 
-The code is in the repository under ir_door_lock.ino
+The code is in the repository under door_lock_remote.ino
 .
 It uses the IRremote library to decode remote signals.
 
